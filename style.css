@@ -1,0 +1,72 @@
+font-family: "__Inter_31ef15", "__Inter_Fallback_31ef15";
+
+133d76c150202f2a.css:1
+Beste overeenkomst .radix-themes
+var(--default-font-family)
+
+133d76c150202f2a.css:2
+Parent-overeenkomst html
+var(--font-inter)
+
+:root {
+    --font-size: 2em;
+    /* <p> tekst */
+	--text-color:rgb(128, 128, 128); 
+}
+
+@font-face{
+font-family:"BoltFont";
+src: url(saveweb2zip-com-bolt-eu/fonts/e5f448bdf22d4ede-s.woff2);
+font-weight: normal;
+font-style:normal;
+}
+
+body{
+    margin:0;
+    font-family: "BoltFont", sans-serif;
+}
+
+.start-section{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    margin:8em;
+}
+
+h1{
+font-size: 3.8em;
+text-align: center;
+}
+
+p{
+    color:var(--text-color);
+    font-size: 1.3em;
+    font-family:var(--font-family);
+    font-weight: normal;
+    text-align: center;
+    margin: 0;
+}
+
+ a{
+    text-decoration: none;
+    color: white;
+    padding: 1em;
+    padding-left: 12em;
+    padding-right: 12em;
+    margin: 0;
+    border-radius: 1em;
+    background-color: green;
+}
+ div a{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.5em;
+    margin-top: 3em;
+ }
+img{
+    max-width: 100%;
+    height: auto;
+    display:block;
+}
